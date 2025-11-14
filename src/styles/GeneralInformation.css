@@ -1,0 +1,109 @@
+/* General Information Section Styles */
+
+.general-information-section {
+  background: linear-gradient(135deg, var(--bg-primary) 0%, var(--bg-secondary) 100%);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+  max-width: 600px;
+  margin: var(--space-lg) auto;
+  box-shadow: var(--shadow-md);
+  transition: all var(--transition-base);
+}
+
+.general-information-section:hover {
+  box-shadow: var(--shadow-lg);
+  border-color: var(--primary-light);
+}
+
+.general-information-title {
+  font-size: var(--font-size-2xl);
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: var(--space-lg);
+  text-align: center;
+  padding-bottom: var(--space-md);
+  letter-spacing: -0.02em;
+}
+
+/* Form Input Styling */
+.formInput {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: var(--space-lg);
+  gap: var(--space-sm);
+}
+
+.formInput label {
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--text-primary);
+  letter-spacing: 0.025em;
+  text-transform: capitalize;
+}
+
+.formInput input {
+  padding: var(--space-md);
+  font-size: var(--font-size-md);
+  color: var(--text-primary);
+  background-color: var(--bg-primary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  font-family: inherit;
+  transition: all var(--transition-fast);
+}
+
+.formInput input::placeholder {
+  color: var(--text-light);
+}
+
+.formInput input:hover {
+  border-color: var(--primary-light);
+  background-color: var(--bg-primary);
+}
+
+.formInput input:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+  background-color: var(--bg-primary);
+}
+
+.formInput input:disabled {
+  background-color: var(--bg-tertiary);
+  color: var(--text-light);
+  cursor: not-allowed;
+}
+
+/* Display Section (View Mode) */
+.display-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  margin: var(--space-lg) 0;
+  padding: var(--space-lg);
+  background-color: var(--bg-secondary);
+  border-radius: var(--radius-md);
+  border-left: 4px solid var(--primary);
+}
+
+.display-item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.display-label {
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: capitalize;
+  letter-spacing: 0.025em;
+}
+
+.display-value {
+  font-size: var(--font-size-md);
+  color: var(--text-primary);
+  word-break: break-word;
+  line-height: 1.5;
+}
